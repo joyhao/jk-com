@@ -1,0 +1,9 @@
+:root {
+  .dark {
+    --bk1: #ffccff;
+  }
+}
+
+.test {
+  color: #ffccff;
+}

@@ -1,0 +1,38 @@
+{
+  "name": "jk-com",
+  "private": false,
+  "version": "0.0.47",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/jk-com.umd.cjs",
+  "module": "./dist/jk-com.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/jk-com.js",
+      "require": "./dist/jk-com.umd.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "scripts": {
+    "start": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.17"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "@vue/tsconfig": "^0.7.0",
+    "autoprefixer": "^10.4.21",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4",
+    "vite-plugin-dts": "^4.5.4",
+    "vite-plugin-style-inject": "^0.0.1",
+    "vue-tsc": "^2.2.12"
+  }
+}
